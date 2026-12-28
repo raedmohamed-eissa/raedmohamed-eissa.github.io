@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raed Mohamed Eissa | CV</title>
+<meta name="description" content="Curriculum vitae of Raed Mohamed Eissa, Area SFO at Smart Sense.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231f4e79%22/><text x=%2250%22 y=%2270%22 font-family=%22Helvetica,Arial%22 font-size=%2256%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>R</text></svg>">
+<style>
+:root{
+  --paper:#ffffff;
+  --wash:#f5f7f9;
+  --ink:#0f1722;
+  --text:#39424f;
+  --muted:#6b7684;
+  --line:#e3e7ec;
+  --accent:#1f4e79;
+  --accent-soft:#eef3f8;
+  --radius:16px;
+  --maxw:1060px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  font-size:17px;line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ---------- hero ---------- */
+.hero{display:grid;gap:24px;padding:36px 0 30px}
+.hero__photo{order:-1;justify-self:start}
+.hero__photo{width:112px;height:112px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 10px 30px rgba(15,23,34,.08)}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero h1{font-size:clamp(1.95rem,6vw,2.65rem);line-height:1.08;letter-spacing:-.022em;font-weight:700;color:var(--ink)}
+.hero__role{margin-top:10px;font-size:1.03rem;font-weight:600;color:var(--accent);letter-spacing:.005em}
+.hero__intro{margin-top:14px;max-width:54ch;color:var(--text)}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:999px;font-size:.95rem;font-weight:600;letter-spacing:.01em;border:1px solid transparent;transition:background .18s,border-color .18s,color .18s,transform .18s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn--primary{background:var(--accent);color:#fff}
+.btn--primary:hover{background:#173c5d}
+.btn--ghost{background:#fff;border-color:#cfd6df;color:var(--ink)}
+.btn--ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- sections ---------- */
+.section{padding:34px 0;border-top:1px solid var(--line)}
+.section__label{display:flex;align-items:center;gap:16px;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.section__label::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
+.section p + p{margin-top:14px}
+.prose{max-width:70ch}
+.prose p{color:var(--text)}
+
+/* contact */
+.contact{display:grid;gap:20px}
+.contact__rows{display:grid;gap:10px}
+.contact__row{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.97rem}
+.contact__row dt{font-weight:600;color:var(--ink);min-width:64px}
+.contact__row dd{margin:0;color:var(--text)}
+.contact__links{font-size:.97rem;color:var(--muted)}
+
+/* experience */
+.job{display:grid;gap:3px}
+.job + .job{margin-top:30px}
+.job__date{font-size:.79rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.job__title{font-size:1.1rem;font-weight:700;color:var(--ink);margin-top:5px;letter-spacing:-.008em}
+.job__org{font-size:.98rem;color:var(--muted)}
+.bullets{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.bullets li{position:relative;padding-left:20px;font-size:.98rem;line-height:1.6}
+.bullets li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.5}
+
+/* definition rows */
+.rows{display:grid;gap:0}
+.rows__item{display:grid;gap:2px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rows__item:first-child{padding-top:0}
+.rows__item:last-child{border-bottom:0;padding-bottom:0}
+.rows__item dt{font-weight:600;color:var(--ink);font-size:.98rem}
+.rows__item dd{margin:0;font-size:.98rem;color:var(--text)}
+
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li{background:var(--accent-soft);border:1px solid #dde6ef;color:#173c5d;border-radius:999px;padding:7px 15px;font-size:.89rem;font-weight:600}
+
+/* devices */
+.devices{display:grid;gap:14px;margin-top:26px;align-items:start}
+.device{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;transition:border-color .18s,box-shadow .18s}
+.device:hover{border-color:#ccd5df;box-shadow:0 8px 24px rgba(15,23,34,.07)}
+.device[open]{border-color:#c3cfdb;box-shadow:0 10px 28px rgba(15,23,34,.08)}
+.device > summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;padding:12px}
+.device > summary::-webkit-details-marker{display:none}
+.device__shot{position:relative;width:92px;height:92px;border-radius:11px;background:var(--wash);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.device__shot img{width:100%;height:100%;object-fit:contain;padding:8px}
+.device__meta{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-width:0}
+.device__num{position:absolute;top:7px;left:9px;font-size:.7rem;font-weight:700;color:#a3adb9;letter-spacing:.08em;line-height:1}
+.device__brand{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.2;margin-bottom:5px}
+.device__name{display:block;font-size:1rem;font-weight:650;color:var(--ink);letter-spacing:-.005em;line-height:1.3}
+.device__price{display:block;margin-top:5px;font-size:.92rem;font-weight:600;color:var(--accent);line-height:1.3}
+.device__chev{flex:0 0 auto;width:20px;height:20px;margin-top:4px;color:var(--muted);transition:transform .2s,color .2s}
+.device[open] .device__chev{transform:rotate(180deg);color:var(--accent)}
+.device__body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:2px}
+.specs{display:grid;margin:0;padding:0}
+.spec{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
+.spec:last-child{border-bottom:0;padding-bottom:0}
+.spec dt{color:var(--muted)}
+.spec dd{margin:0;color:var(--ink);font-weight:600;text-align:right}
+.spec--price dd{color:var(--accent)}
+.price-note{margin-top:18px;font-size:.86rem;color:var(--muted)}
+
+/* footer */
+.footer{padding:30px 0 56px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+
+/* ---------- larger screens ---------- */
+@media (min-width:760px){
+  body{font-size:17.5px}
+  .wrap{padding:0 32px}
+  .hero{grid-template-columns:minmax(0,1fr) 208px;align-items:center;gap:52px;padding:64px 0 52px}
+  .hero__photo{width:208px;height:208px;order:2;justify-self:end}
+  .hero__body{order:1}
+  .hero__actions{margin-top:28px}
+  .section{padding:44px 0}
+  .contact{grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:32px}
+  .contact__links{text-align:right}
+  .job{grid-template-columns:158px minmax(0,1fr);column-gap:30px}
+  .job__date{grid-row:1 / span 3;padding-top:4px}
+  .job__title{margin-top:0}
+  .job > *:not(.job__date){grid-column:2}
+  .rows__item{grid-template-columns:330px minmax(0,1fr);gap:24px;align-items:baseline;padding:14px 0}
+  .devices{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
+  .device > summary{grid-template-columns:1fr;gap:0;padding:0;align-items:stretch}
+  .device__shot{width:100%;height:auto;aspect-ratio:1 / 1;border-radius:0;background:#f7f8fa}
+  .device__shot img{padding:20px}
+  .device__meta{padding:16px 18px 18px;align-items:flex-start}
+  .device__chev{margin-top:3px}
+  .device__body{padding:4px 18px 18px}
+}
+@media (min-width:1000px){
+  .devices{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
+@media print{
+  body{font-size:11pt;color:#000}
+  .hero{padding:0 0 20px;grid-template-columns:1fr 130px}
+  .hero__photo{width:130px;height:130px;box-shadow:none}
+  .hero__actions{display:none}
+  .section{padding:18px 0;break-inside:avoid}
+  .device{break-inside:avoid}
+  .footer{padding:18px 0 0}
+}
+
+.cv-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:.92rem;font-weight:650}
+.cv-nav a{color:var(--accent)}
+.cv-nav .cv-mark{color:var(--ink);letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+</style><body>
+<div class="wrap">
+  <nav class="cv-nav" aria-label="Page navigation">
+    <span class="cv-mark">Raed Mohamed Eissa | CV</span>
+    <a href="/">Back to Galaxy devices</a>
+  </nav>
+  <header class="hero">
+    <div class="hero__body">
+      <h1>Raed Mohamed Eissa</h1>
+      <p class="hero__role">Area SFO, Smart Sense</p>
+      <p class="hero__intro">Ten years in mobile retail. Area SFO at Smart Sense, Samsung's agent in Egypt. Based in 10th of Ramadan City, Sharqia.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://wa.me/201062933343">WhatsApp</a>
+        <a class="btn btn--ghost" href="mailto:h.raed.mohamed@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="assets/raed.jpg" alt="Raed Mohamed Eissa" width="720" height="720">
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section" aria-labelledby="l-contact">
+      <h2 class="section__label" id="l-contact">Contact</h2>
+      <div class="contact">
+        <dl class="contact__rows">
+          <div class="contact__row"><dt>Mobile</dt><dd><a href="tel:+201062933343">+20 106 293 3343</a></dd></div>
+          <div class="contact__row"><dt>Email</dt><dd><a href="mailto:h.raed.mohamed@gmail.com">h.raed.mohamed@gmail.com</a></dd></div>
+        </dl>
+        <p class="contact__links"><a href="https://www.facebook.com/Raed.Boumbo1">Facebook page</a> &#183; <a href="https://www.linkedin.com/in/raedmohamed-eissa/">LinkedIn</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="l-about">
+      <h2 class="section__label" id="l-about">About</h2>
+      <div class="prose">
+        <p>More than ten years in retail sales, ten of them in mobile phones with multinationals: Samsung and Alcatel. I started as a shop-floor salesperson and now supervise a region, running field sales operations and training sales teams.</p>
+        <p>At Samsung I hit 120% of the quarterly sales target consistently. I have also run my own business, so I know the cost side and the customer side of the counter.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="l-exp">
+      <h2 class="section__label" id="l-exp">Experience</h2>
+
+      <article class="job">
+        <p class="job__date">2022 - Present</p>
+        <h3 class="job__title">Area SFO</h3>
+        <p class="job__org">Smart Sense, Samsung Agent (Consumer Electronics)</p>
+        <ul class="bullets">
+          <li>Manage field sales operations for Samsung consumer electronics</li>
+          <li>Train and support retail staff on product knowledge and upselling</li>
+          <li>Contribute to revenue growth through customer engagement and market expansion</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="job__date">2017 - 2021</p>
+        <h3 class="job__title">Sales Promoter</h3>
+        <p class="job__org">Smart Sense, Samsung Agent</p>
+        <ul class="bullets">
+          <li>Consistently achieved 120% of quarterly sales targets</li>
+          <li>Delivered in-store demonstrations to raise product awareness and sales</li>
+          <li>Worked with marketing teams to run promotional campaigns</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="job__date">2016 - 2017</p>
+        <h3 class="job__title">Sales Promoter</h3>
+        <p class="job__org">Alcatel Mobile Egypt</p>
+        <ul class="bullets">
+          <li>Increased sales through customer engagement and personal recommendations</li>
+          <li>Provided after-sales support to improve customer satisfaction</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <p class="job__date">2011 - 2016</p>
+        <h3 class="job__title">Earlier roles</h3>
+        <ul class="bullets">
+          <li>Sales &amp; Marketing Executive, Ghost Sharm Tours, Sharm El Sheikh (2015 - 2016)</li>
+          <li>Owner, Mexicano Caf&#233; (2013 - 2015)</li>
+          <li>Cashier Supervisor, Nexx Clothes Agency (2011 - 2013)</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="l-edu">
+      <h2 class="section__label" id="l-edu">Education</h2>
+      <dl class="rows">
+        <div class="rows__item"><dt>Bachelor of Business Administration (BBA)</dt><dd>Zagazig University, 2015</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" aria-labelledby="l-courses">
+      <h2 class="section__label" id="l-courses">Courses and certificates</h2>
+      <dl class="rows">
+        <div class="rows__item"><dt>ICDL</dt><dd>Microsoft Office (Word, Excel, PowerPoint)</dd></div>
+        <div class="rows__item"><dt>Digital Marketing</dt><dd>Google and Facebook</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" aria-labelledby="l-skills">
+      <h2 class="section__label" id="l-skills">Skills</h2>
+      <ul class="chips">
+        <li>Team leadership</li>
+        <li>Sales strategy</li>
+        <li>Negotiation</li>
+        <li>Customer service</li>
+        <li>Problem solving</li>
+        <li>Digital marketing</li>
+        <li>MS Office</li>
+        <li>CRM tools</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="l-lang">
+      <h2 class="section__label" id="l-lang">Languages</h2>
+      <dl class="rows">
+        <div class="rows__item"><dt>Arabic</dt><dd>Native</dd></div>
+        <div class="rows__item"><dt>English</dt><dd>Intermediate, able to communicate in daily work situations</dd></div>
+      </dl>
+    </section>
+
+
+  </main>
+  <footer class="footer">Last updated December 2026. This page is an introduction only; nothing is sold or booked through it.</footer>
+</div>
+</body>
+</html>
