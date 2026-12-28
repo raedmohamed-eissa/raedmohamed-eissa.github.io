@@ -114,6 +114,19 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 @media print{.site-header,.hero-actions{display:none}.section{break-inside:avoid}.device{break-inside:avoid}}
+/* Mobile-first rhythm and reading polish */
+.hero-inner{padding-top:46px;padding-bottom:40px}
+.hero h1{letter-spacing:-.05em;line-height:1.02}
+.section{padding-top:36px;padding-bottom:36px}
+.prose{max-width:68ch;color:var(--muted);font-size:.94rem}
+.section-intro{line-height:1.5}
+.news-card{min-height:154px;padding:20px}
+.site-footer{font-size:.81rem;line-height:1.55}
+@media(min-width:680px){
+  .hero-inner{padding-top:78px;padding-bottom:70px}
+  .section{padding-top:56px;padding-bottom:56px}
+  .news-card{min-height:156px}
+}
 </style>
 </head>
 <body>
