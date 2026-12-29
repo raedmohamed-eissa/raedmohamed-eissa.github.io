@@ -1358,7 +1358,24 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
   if (!menu) return;
   function closeMenu() { if (menu.open) { menu.open = false; } }
   Array.prototype.forEach.call(menu.querySelectorAll('.menu-panel a'), function (link) {
-    link.addEventListener('click', function () { setTimeout(closeMenu, 0); });
+    link.addEventListener('click', function (e) {
+      var href = link.getAttribute('href') || '';
+      if (href.charAt(0) === '#') {
+        // same page: let the browser scroll, then close the panel
+        setTimeout(closeMenu, 0);
+        return;
+      }
+      // leaving the page: close the panel first, then navigate ourselves, so closing
+      // the panel cannot cancel the navigation
+      e.preventDefault();
+      if (link.target === '_blank') {
+        window.open(link.href, '_blank', 'noopener');
+        closeMenu();
+      } else {
+        closeMenu();
+        window.location.assign(link.href);
+      }
+    });
   });
   document.addEventListener('click', function (e) {
     if (menu.open && !menu.contains(e.target)) closeMenu();
