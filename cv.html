@@ -160,6 +160,12 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .cv-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:.92rem;font-weight:650}
 .cv-nav a{color:var(--accent)}
 .cv-nav .cv-mark{color:var(--ink);letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+/* mobile nav: keep both labels on a single line on small screens */
+@media(max-width:679px){
+  .cv-nav{gap:10px}
+  .cv-nav .cv-mark{font-size:.66rem;letter-spacing:.06em;white-space:nowrap}
+  .cv-nav a{font-size:.8rem;white-space:nowrap}
+}
 </style><body>
 <div class="wrap">
   <nav class="cv-nav" aria-label="Page navigation">
