@@ -73,6 +73,10 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .job__date{font-size:.79rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 .job__title{font-size:1.1rem;font-weight:700;color:var(--ink);margin-top:5px;letter-spacing:-.008em}
 .job__org{font-size:.98rem;color:var(--muted)}
+.job--employer .job__org{font-weight:600;color:var(--text)}
+.roles{margin-top:20px;display:grid;gap:24px;padding-left:18px;border-left:2px solid var(--line)}
+.role__date{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.role__title{font-size:1.02rem;font-weight:700;color:var(--ink);margin-top:4px;letter-spacing:-.008em}
 .bullets{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
 .bullets li{position:relative;padding-left:20px;font-size:.98rem;line-height:1.6}
 .bullets li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.5}
@@ -211,26 +215,30 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
     <section class="section" aria-labelledby="l-exp">
       <h2 class="section__label" id="l-exp">Experience</h2>
 
-      <article class="job">
-        <p class="job__date">2022 - Present</p>
-        <h3 class="job__title">Area SFO</h3>
-        <p class="job__org">Smart Sense, Samsung Agent (Consumer Electronics)</p>
-        <ul class="bullets">
-          <li>Manage field sales operations for Samsung consumer electronics</li>
-          <li>Train and support retail staff on product knowledge and upselling</li>
-          <li>Contribute to revenue growth through customer engagement and market expansion</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <p class="job__date">2017 - 2021</p>
-        <h3 class="job__title">Sales Promoter</h3>
-        <p class="job__org">Smart Sense, Samsung Agent</p>
-        <ul class="bullets">
-          <li>Consistently achieved 120% of quarterly sales targets</li>
-          <li>Delivered in-store demonstrations to raise product awareness and sales</li>
-          <li>Worked with marketing teams to run promotional campaigns</li>
-        </ul>
+      <article class="job job--employer">
+        <p class="job__date">2017 - Present</p>
+        <h3 class="job__title">Smart Sense</h3>
+        <p class="job__org">Samsung Agent &middot; Samsung Mobile &middot; Ash Sharqiyah, Egypt</p>
+        <div class="roles">
+          <div class="role">
+            <p class="role__date">2022 - Present</p>
+            <h4 class="role__title">Area Supervisor</h4>
+            <ul class="bullets">
+              <li>Manage field sales operations for Samsung mobile devices</li>
+              <li>Train and support retail staff on product knowledge and upselling</li>
+              <li>Contribute to revenue growth through customer engagement and market expansion</li>
+            </ul>
+          </div>
+          <div class="role">
+            <p class="role__date">2017 - 2021</p>
+            <h4 class="role__title">Sales Promoter</h4>
+            <ul class="bullets">
+              <li>Consistently achieved 120% of quarterly sales targets</li>
+              <li>Delivered in-store demonstrations to raise product awareness and sales</li>
+              <li>Worked with marketing teams to run promotional campaigns</li>
+            </ul>
+          </div>
+        </div>
       </article>
 
       <article class="job">
